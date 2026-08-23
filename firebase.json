@@ -1,0 +1,29 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "meditrack-capstone",
+          "appId": "1:1010473024490:android:734bc89cbc1587ddbad093",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "meditrack-capstone",
+          "configurations": {
+            "android": "1:1010473024490:android:734bc89cbc1587ddbad093",
+            "ios": "1:1010473024490:ios:306663e9dc99d93cbad093",
+            "macos": "1:1010473024490:ios:306663e9dc99d93cbad093",
+            "web": "1:1010473024490:web:edf29da6471f9525bad093",
+            "windows": "1:1010473024490:web:eae3111d0e4f47f9bad093"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010473024490",
+    "project_id": "meditrack-capstone",
+    "storage_bucket": "meditrack-capstone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010473024490:android:734bc89cbc1587ddbad093",
+        "android_client_info": {
+          "package_name": "com.example.meditrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF38JaqYuNqZ8Xd3geNnrQvHMqwk11q4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
